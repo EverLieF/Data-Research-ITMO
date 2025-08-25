@@ -118,23 +118,6 @@
 
 **Модель (базовая)**: Logistic Regression / LightGBM c учётом дисбаланса и калибровкой вероятностей. Комбинация «Правила + ML».
 
-## Репродукция
-
-1. Скопируйте файлы данных в `data/`:
-   - `data/transaction_fraud_data.parquet`
-   - `data/historical_currency_exchange.parquet`
-
-2. Установите зависимости:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. Запустите ноутбук:
-   ```bash
-   jupyter lab  # или jupyter notebook
-   ```
-   Откройте `notebooks/01_data_quality_and_eda.ipynb` и выполните ячейки сверху вниз.
-
 ## Быстрый пуш в пустой GitHub-репозиторий
 
 ```bash
